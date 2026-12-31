@@ -16,7 +16,7 @@ sitemap: true
 
 2016/6/22 の日記。 (2024/11/19 記事化)
 
-![](/images/2016-rakugaki/20160622_todays-me-sun-glasses.png)
+![2016/6/22 今日の自分劇場 - サングラス](/images/2016-rakugaki/20160622_todays-me-sun-glasses.png)
 
 
 当時これらの絵日記は twitter と LINE （のプロファイルあたり？）に投稿していて、

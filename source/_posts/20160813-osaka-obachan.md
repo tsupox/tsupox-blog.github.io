@@ -16,7 +16,7 @@ sitemap: true
 
 2016/8/13 に書いたもの。 (2025/1/10 記事化)
 
-![](/images/2016-rakugaki/20160813_todays-me-osaka-obachan.png)
+![2016/8/13 大阪のおばちゃん](/images/2016-rakugaki/20160813_todays-me-osaka-obachan.png)
 
 当時のコメント
 ---

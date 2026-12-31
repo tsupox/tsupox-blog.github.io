@@ -16,4 +16,4 @@ sitemap: true
 
 梅雨に入ってしまったしずっとこんな感じ。
 
-![](/images/2026/06/20260608-this-weekend.jpeg)
+![この土日](/images/2026/06/20260608-this-weekend.jpeg)

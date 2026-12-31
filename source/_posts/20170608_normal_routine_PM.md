@@ -16,7 +16,7 @@ sitemap: true
 
 2017/6/8 の日記。 (2026/1/17 記事化)
 
-![](/images/2017-rakugaki/20170608_normal_routine_PM.png)
+![2017/6/8 今日の つぽ 劇場 - 普通の１日（午後編）](/images/2017-rakugaki/20170608_normal_routine_PM.png)
 
 
 ---

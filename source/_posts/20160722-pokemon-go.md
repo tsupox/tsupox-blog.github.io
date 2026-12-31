@@ -16,7 +16,7 @@ sitemap: true
 
 2016/7/22 の日記。 (2024/12/14 記事化)
 
-![](/images/2016-rakugaki/20160722_todays-me-pokemon-go.png)
+![2016/7/22 今日の自分劇場 - ポケモン GO](/images/2016-rakugaki/20160722_todays-me-pokemon-go.png)
 
 当時のコメント
 ---

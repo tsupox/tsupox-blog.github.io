@@ -15,4 +15,4 @@ sitemap: true
 tsupox の過去からの落書き置き場です。
 落書きじゃないものも混じるかもしれません。
 
-![](/images/neko-king.png)
+![Welcome!](/images/neko-king.png)

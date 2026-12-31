@@ -17,4 +17,4 @@ sitemap: true
 
 試作品貼るとこなくてエアコンのリモコンに貼りました。
 
-![](/images/2026/04/20260412-pukkuri-sticker.jpg)
+![はやり（？）のぷっくりシール](/images/2026/04/20260412-pukkuri-sticker.jpg)

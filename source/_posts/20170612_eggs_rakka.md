@@ -16,7 +16,7 @@ sitemap: true
 
 2017/6/12 の日記。 (2026/1/17 記事化)
 
-![](/images/2017-rakugaki/20170612_eggs_rakka.png)
+![2017/6/12 今日の つぽ 劇場 - 落下事件](/images/2017-rakugaki/20170612_eggs_rakka.png)
 
 
 ---

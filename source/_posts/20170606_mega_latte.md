@@ -16,7 +16,7 @@ sitemap: true
 
 2017/6/6 の日記。 (2026/1/17 記事化)
 
-![](/images/2017-rakugaki/20170606_mega_latte.png)
+![2017/6/6 今日の つぽ 劇場 - メガラテ](/images/2017-rakugaki/20170606_mega_latte.png)
 
 
 ---

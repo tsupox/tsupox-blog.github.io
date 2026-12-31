@@ -15,7 +15,7 @@ sitemap: true
 
 2017/3/27 の日記。 (2025/7/11 記事化)
 
-![](/images/2017-rakugaki/20170327_kemono_friends.png)
+![2017/3/27 今日の つぽ 劇場 - ジャパリパーク！](/images/2017-rakugaki/20170327_kemono_friends.png)
 
 このころは「けものフレンズ」にドはまりしてたみたいです。
 

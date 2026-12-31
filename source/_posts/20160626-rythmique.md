@@ -16,7 +16,7 @@ sitemap: true
 
 2016/6/26 の日記。 (2024/11/20 記事化)
 
-![](/images/2016-rakugaki/20160626_todays-me-rythmique.png)
+![2016/6/26 今日の自分劇場 - リトミック](/images/2016-rakugaki/20160626_todays-me-rythmique.png)
 
 
 「当時のコメント」に突っ込みます。これはフランス語です。調べた。

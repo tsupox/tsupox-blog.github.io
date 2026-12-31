@@ -16,7 +16,7 @@ sitemap: true
 
 2016/7/3 の日記。 (2024/11/23 記事化)
 
-![](/images/2016-rakugaki/20160703_todays-mother-sadogashima.png)
+![2016/7/3 今日の 母 劇場 - 佐渡島](/images/2016-rakugaki/20160703_todays-mother-sadogashima.png)
 
 
 今思い返してみて「島の形が丸々一望できる」というところがポイントなのだなぁと。

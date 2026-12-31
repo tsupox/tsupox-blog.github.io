@@ -18,7 +18,7 @@ sitemap: true
 
 2016/9/17 の日記。 (2025/1/18 記事化)
 
-![](/images/2016-rakugaki/20160917_todays-me-secret-of-long-life.png)
+![2016/9/17 今日の つぽ 劇場 - 長生きの秘訣](/images/2016-rakugaki/20160917_todays-me-secret-of-long-life.png)
 
 子供たち（多分きょうだい）が「長生きする 30 の秘訣」って本を読んでて、
 「今の子はこどものうちからそんなことを考えるの？！」と思ったかんじでした。

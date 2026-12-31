@@ -14,7 +14,7 @@ cover_index: /images/2025-works/WindowsDesktopHebi.png
 sitemap: true
 ---
 
-![](/images/2025-works/WindowsDesktopHebi.png)
+![2025/1/10 あけましておめでとうございます。 Windows デスクトップ作りました。](/images/2025-works/WindowsDesktopHebi.png)
 
 2025 年あけましておめでとうございます。
 今年もよろしくお願いいたします。

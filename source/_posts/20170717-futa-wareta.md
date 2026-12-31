@@ -15,7 +15,7 @@ sitemap: true
 
 2017/7/17 の日記。 (2025/1/25 記事化)
 
-![](/images/2017-rakugaki/20170717-me-futa-wareta.jpg)
+![2017/7/17 今日の つぽ 劇場 - ふた割れた](/images/2017-rakugaki/20170717-me-futa-wareta.jpg)
 
 ＜イラスト内コメント＞
 ---

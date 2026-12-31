@@ -16,4 +16,4 @@ sitemap: true
 
 かわいい。
 
-![](/images/2026/04/20260412-pukkuri-stickers2.jpeg)
+![ぷっくりシールたち](/images/2026/04/20260412-pukkuri-stickers2.jpeg)

@@ -15,7 +15,7 @@ sitemap: true
 
 2017/7/25 の日記。 (2025/1/12 記事化)
 
-![](/images/2017-rakugaki/20170725-me-zero-padding.jpg)
+![2017/7/25 今日の つぽ 劇場 - ゼロ・パディング](/images/2017-rakugaki/20170725-me-zero-padding.jpg)
 
 ＜イラスト内コメント＞
 ---

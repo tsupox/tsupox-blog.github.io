@@ -16,7 +16,7 @@ sitemap: true
 
 2016/8/5 に書いたもの。 (2024/12/22 記事化)
 
-![](/images/2016-rakugaki/20160805_todays-me-ice-cafe-au-lait.png)
+![2016/8/5 アイスカフェオレ](/images/2016-rakugaki/20160805_todays-me-ice-cafe-au-lait.png)
 
 
 当時のコメント

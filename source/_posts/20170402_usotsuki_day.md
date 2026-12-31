@@ -16,7 +16,7 @@ sitemap: true
 
 2017/4/2 の日記。 (2025/7/13 記事化)
 
-![](/images/2017-rakugaki/20170402_usotsuki_day.png)
+![2017/4/2 今日の つぽ 劇場 - うそつき Day](/images/2017-rakugaki/20170402_usotsuki_day.png)
 
 ---
 ＜画像内コメント＞

@@ -16,7 +16,7 @@ sitemap: true
 
 2016/6/29 の日記。 (2024/11/23 記事化)
 
-![](/images/2016-rakugaki/20160629_todays-me-takeuma-master.png)
+![2016/6/29 今日の自分劇場 - 竹馬名人](/images/2016-rakugaki/20160629_todays-me-takeuma-master.png)
 
 
 このあとだいぶ後に竹馬乗る機会があったからやってみたら全く歩けなくて驚愕。

@@ -16,7 +16,7 @@ sitemap: true
 
 2016/8/11 に書いたもの。 (2024/12/27 記事化)
 
-![](/images/2016-rakugaki/20160811_todays-mother-danbo-chan.png)
+![2016/8/11 ダンボーちゃん](/images/2016-rakugaki/20160811_todays-mother-danbo-chan.png)
 
 当時のコメント
 ---

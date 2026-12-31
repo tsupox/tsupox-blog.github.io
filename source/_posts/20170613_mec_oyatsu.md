@@ -16,7 +16,7 @@ sitemap: true
 
 2017/6/13 の日記。 (2026/1/17 記事化)
 
-![](/images/2017-rakugaki/20170613_mec_oyatsu.png)
+![2017/6/13 今日の つぽ 劇場 - MEC食おやつ](/images/2017-rakugaki/20170613_mec_oyatsu.png)
 
 
 ---

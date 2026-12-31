@@ -22,4 +22,4 @@ sitemap: true
 
 黒ミャクミャク。
 
-![](/images/2026/04/20260413-osaka-expo-1-year-anniversary.jpeg)
+![大阪・関西万博一周年🎉](/images/2026/04/20260413-osaka-expo-1-year-anniversary.jpeg)

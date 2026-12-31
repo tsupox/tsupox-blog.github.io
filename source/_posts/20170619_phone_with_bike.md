@@ -16,7 +16,7 @@ sitemap: true
 
 2017/6/19 の日記。 (2026/1/17 記事化)
 
-![](/images/2017-rakugaki/20170619_phone_with_bike.png)
+![2017/6/19 今日の つぽ 劇場 - チャリでスマホ](/images/2017-rakugaki/20170619_phone_with_bike.png)
 
 
 ---

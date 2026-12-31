@@ -18,7 +18,7 @@ sitemap: true
 5月に会社のイベントの景品でもらったこのドリンクチケット、今日 (2024/11/24) までだったからあわてて使いました。
 使う前に久しぶりにこのねこを書きました。
 
-![](/images/2024-rakugaki/2024-11-24_starbucks_drink_ticket1.jpg)
-![](/images/2024-rakugaki/2024-11-24_starbucks_drink_ticket2.jpg)
+![2024/11/24 スタバドリンクチケット](/images/2024-rakugaki/2024-11-24_starbucks_drink_ticket1.jpg)
+![2024/11/24 スタバドリンクチケット](/images/2024-rakugaki/2024-11-24_starbucks_drink_ticket2.jpg)
 
 
