@@ -22,6 +22,7 @@
   }
   %>
   <title><% if (title){ %><%= __(title) %> | <% } %><%= config.title %></title>
+  <link rel="canonical" href="<%- url.replace(/index\.html$/, '') %>">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <% if (page.keywords){ %>
     <meta name="keywords" content="<%- page.keywords %>" />
